@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <!-- Header Section -->
+    <header>
+        <h1>My Portfolio</h1>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- About Section -->
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <img src="profile.png"
+             alt="My Profile Photo"
+             class="profile-img">
+
+        <p>
+            Hello! My name is shrasti.
+            I am learning web development and this is my
+            first portfolio website.
+        </p>
+
+    </section>
+
+    <hr>
+
+
+    <!-- Skills Section -->
+    <section id="skills">
+
+        <h2>My Skills</h2>
+
+        <table>
+            <tr>
+                <th>Skill</th>
+                <th>Level</th>
+            </tr>
+
+            <tr>
+                <td>HTML</td>
+                <td>Beginner</td>
+            </tr>
+
+            <tr>
+                <td>CSS</td>
+                <td>Beginner</td>
+            </tr>
+
+            <tr>
+                <td>JavaScript</td>
+                <td>Learning</td>
+            </tr>
+        </table>
+
+    </section>
+
+    <hr>
+
+
+    <!-- Projects Section -->
+    <section id="projects">
+
+        <h2>My Projects</h2>
+
+        <div class="project-card">
+            <h3>Project 1</h3>
+            <p>A simple HTML and CSS webpage.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Project 2</h3>
+            <p>Another beginner web development project.</p>
+        </div>
+
+    </section>
+
+    <hr>
+
+
+    <!-- Contact Section -->
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <form>
+
+            <label for="name">Name:</label>
+            <input type="text"
+                   id="name"
+                   name="name"
+                   placeholder="Enter your name"
+                   required>
+
+            <br><br>
+
+            <label for="email">Email:</label>
+            <input type="email"
+                   id="email"
+                   name="email"
+                   placeholder="Enter your email"
+                   required>
+
+            <br><br>
+
+            <label for="message">Message:</label>
+            <textarea id="message"
+                      name="message"
+                      placeholder="Write your message"
+                      required></textarea>
+
+            <br><br>
+
+            <button type="submit">Send</button>
+
+        </form>
+
+    </section>
+
+
+    <!-- Footer Section -->
+    <footer>
+        <p>&copy; 2026 My Portfolio. All Rights Reserved.</p>
+    </footer>
+
+
+    <!-- Back To Top Button -->
+    <a href="#top" class="top-button">↑ Back to Top</a>
+
+</body>
+</html>
